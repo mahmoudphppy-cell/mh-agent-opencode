@@ -30,8 +30,11 @@ jobs:
       - name: Build Debug APK
         run: ./gradlew assembleDebug --no-daemon --stacktrace
 
-      - name: Upload APK
+      - name: Find and list APKs
+        run: find app/build/outputs/apk -name "*.apk" -ls
+
+      - name: Upload APKs
         uses: actions/upload-artifact@v4
         with:
-          name: MH-Agent-OpenCode-Debug
-          path: app/build/outputs/apk/debug/*.apk
+          name: MH-Agent-OpenCode-APKs
+          path: app/build/outputs/apk/**/*.apk
