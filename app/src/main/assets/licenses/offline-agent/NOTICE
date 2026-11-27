@@ -1,0 +1,6 @@
+The offline Pi option downloads and executes the following third-party components:
+- Pi coding agent 0.73.1, MIT: https://github.com/badlogic/pi-mono
+- llama.cpp (via Alpine Linux packages), MIT: https://github.com/ggml-org/llama.cpp
+- Qwen3-0.6B model, Apache License 2.0: https://huggingface.co/Qwen/Qwen3-0.6B-GGUF
+Their dependencies have separate licenses distributed by their respective packages.
+Model and software downloads require internet; inference runs locally.

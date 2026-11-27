@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="developer_support_title">المطور</string>
+    <string name="developer_name_label">محمود عادل</string>
+    <string name="developer_role_label">مطور تطبيق MH Agent</string>
+    <string name="developer_telegram_label">تيليجرام</string>
+    <string name="developer_youtube_label">يوتيوب</string>
+    <string name="developer_version_label">MH Agent · الإصدار %1$s</string>
+    <string name="developer_footer">MH Agent · محمود عادل</string>
+</resources>

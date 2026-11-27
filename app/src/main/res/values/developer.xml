@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="developer_support_title">Developer</string>
+    <string name="developer_name_label">Mahmoud Adel</string>
+    <string name="developer_role_label">Developer of MH Agent</string>
+    <string name="developer_telegram_label">Telegram</string>
+    <string name="developer_youtube_label">YouTube</string>
+    <string name="developer_version_label">MH Agent · version %1$s</string>
+    <string name="developer_footer">MH Agent · Mahmoud Adel</string>
+</resources>
